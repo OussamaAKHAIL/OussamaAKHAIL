@@ -12,7 +12,7 @@ My favourite projects are the ones where the hardware, the math and the code all
 <img src="https://skillicons.dev/icons?i=python,cpp,c,matlab,ts,cs,arduino,raspberrypi,tensorflow,electron,latex,unity&perline=12" alt="Python, C++, C, MATLAB, TypeScript, C#, Arduino, Raspberry Pi, TensorFlow, Electron, LaTeX, Unity"><br>
 <sub>…and the industrial side: PLCs (Siemens, Schneider, Allen-Bradley), Modbus RTU, MQTT, FPGA/VHDL.</sub>
 
-📡 Usually listening on **145.800 MHz**. If you hear the ISS pass over Tangier, that's probably my antenna waving.<br>
+📡 Usually listening on **145.800 MHz**.<br>
 😆 I once made a telescope follow the stars. Now I'm trying to make engineers follow my jokes.
 
 <p><a href="https://oussama-ak.vercel.app">🌐 Website</a> · <a href="https://www.linkedin.com/in/oussama-ak-hail-973ab7235/">💼 LinkedIn</a> · 🐙 GitHub: you're already here</p>
